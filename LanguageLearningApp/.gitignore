@@ -1,0 +1,8 @@
+build/
+build-*/
+*.sqlite
+*.before-restore
+*.user
+.vscode/
+.idea/
+.DS_Store
